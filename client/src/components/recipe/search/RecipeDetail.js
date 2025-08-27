@@ -50,12 +50,14 @@ function RecipeDetail(props) {
                 <img className={styles.recipe__image} src={recipe.strMealThumb} alt={recipe.strMeal}/>
                 <div>
                     <div className={styles.recipe__title}>{capitalizeString(recipe.strMeal)}</div>
+                    <div className={styles.recipe__subheader}>Ingredients</div>
                     <ul className={styles.recipe__ingredients}>
                         {recipe.ingredients && recipe.ingredients.map((ingredient, index) => (
                             <li className={styles.recipe__ingredients__item}
                                 key={index}>{ingredient} - {recipe.measures[index]}</li>
                         ))}
                     </ul>
+                    <div className={styles.recipe__subheader}>Instructions</div>
                     <div className={styles.recipe__instructions}
                          style={{whiteSpace: "pre-line"}}>{recipe.strInstructions}</div>
                 </div>

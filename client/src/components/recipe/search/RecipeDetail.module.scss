@@ -8,7 +8,7 @@
   margin-bottom: 5rem;
 
   background-color: rgb(233, 233, 233);
-  padding-top: 10rem;
+  padding-top: 6rem;
 
   @media only screen and (max-width: 1310px) {
     padding-left: 10rem;
@@ -53,12 +53,16 @@
   }
   
   &__title {
-    font-size: 4rem;
+    font-size: 7rem;
+    color: black;
     font-weight: 700;
     font-family: "Noto Serif", serif;
     margin-bottom: 4rem;
-
     position: relative;
+
+    @media only screen and (max-width: 600px) {
+      font-size: 4rem;
+    }
 
     &::after {
       content: "";
@@ -66,21 +70,47 @@
       left: 0;
       right: 0;
       bottom: -12px;
-      height: 2px;
+      height: 4px;
       background-color: #000000;
       margin: 0 auto;
       width: 100%;
-      opacity: 0.25;
+      opacity: 0.5;
     }
+  }
+
+  &__subheader {
+    font-size: 1.75rem;
+    font-weight: 700;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    position: relative;
   }
 
   &__ingredients {
     line-height: 2rem;
-    margin-bottom: 1rem;
+    margin-bottom: 2rem;
     font-size: 1.75rem;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
+    position: relative;
+
+    @media only screen and (max-width: 1000px) {
+      margin-bottom: 2rem;
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -10px;
+      height: 2px;
+      background-color: #000000;
+      margin: 0 auto;
+      width: 100%;
+      opacity: 0.5;
+    }
 
     &__item {
       flex-basis: calc(50% - 2.5rem);
@@ -91,15 +121,13 @@
       &::before {
         content: "";
         position: absolute;
-        top: 0.625rem;
-        left: -.5rem;
+        top: 0.75rem;
+        left: -.4rem;
         width: 0.5rem;
         height: 0.5rem;
-        border-radius: 50%;
         background-color: #000;
       }
     }
-
   }
 
   &__instructions {
@@ -107,7 +135,7 @@
     line-height: 2.5rem;
 
     @media only screen and (max-width: 1000px) {
-      margin-top: 5rem;
+      margin-top: 1rem;
     }
   }
 }
