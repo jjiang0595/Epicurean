@@ -3,10 +3,10 @@ import MainNavigation from './MainNavigation';
 
 function Layout(props) {
     return (
-            <main className={styles.main}>
-                <MainNavigation />
-                {props.children}
-            </main>
+        <main className={styles.main}>
+            <MainNavigation/>
+            {props.children}
+        </main>
     );
 }
 
