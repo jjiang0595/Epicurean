@@ -1,11 +1,8 @@
 import styles from './HomePage.module.scss';
 import {useRef, useState} from "react";
 import {useRouter} from "next/router";
-import AuthAlert from "../user/AuthAlert";
-
 
 const HomePage = () => {
-
     const query = useRef("");
     const router = useRouter();
 
@@ -28,7 +25,6 @@ const HomePage = () => {
     return (
         <>
             <div className={styles.container}>
-                <AuthAlert />
                 <h1 className={styles.search__header}>Epicurean</h1>
                 <form action="#" className={styles.search} onSubmit={submitHandler}>
                     <button className={styles.search__button}>
